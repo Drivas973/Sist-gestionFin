@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banco  Santiago SA - Iniciar Sesion</title>
+</head>
+<body>
+    <header class="branch-header">
+        <h1>Banco Santiago SA</h1>
+    </header>
+    <main>
+        <section>
+            <h2>Acceso a Banca en Linea</h2>
+            <form action="dashboard.html" method="post">
+                <div>
+                     <label for="NombreUsuario">Nombre De Usuario</label>
+                     <br>
+                     <input type="text" id="NombreUsuario" name="NombreUsuario" placeholder="Nombre de Usuario"required/>
+                </div>
+                <br>
+                <div>
+                    <label for="password">Contraseña:</label>
+                    <br>
+                    <input type="password" id="password" name="password" placeholder="Ingrese su Contraseña" required/>
+                </div>
+                <br>
+
+                <!-- Autenticacion Multifactor (MFA)-->
+
+                <div>
+                    <label for="codigoMFA">Codigo de verificacion (MFA):</label>
+                    <br>
+                    <input typer="text" id="codigoMFA" placeholder="Codigo enviado por SMS o GMAIL" required>
+                </div>
+                <br>
+                <button type="submit">Inicio Sesion</button>
+                <br><br>
+                <a href="Recuperar-contraseña.html">¿Olvidaste tu contraseña?</a>
+            </form>
+        </section>
+    </main>
+</body>
+</html> 
