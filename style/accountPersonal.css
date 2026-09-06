@@ -1,0 +1,47 @@
+:root{
+    --color-primary: #0f172a;
+    --color-secondary: #1e3a8a;
+    --color-background: #059669;
+    --color-text: #647448;
+    --font-family: var(jetbrains-mono);
+
+}
+
+*{
+    box-sizing: border-box;
+}
+.payment-section {
+    background-color: var(--color-primary);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    margin-top: 10px;
+}
+#optionCatedorie{
+    contenedor-scrool {
+        overflow-y: auto;
+        max-height: 200px;
+        color: #333;
+        font-size: 14px;
+        font-family: var(--font-family);
+    }
+}
+
+a:link{
+    background-color: lightblue;
+    cursor: pointer;
+    color: green;
+}
+a:visited{
+    color: pink;
+}
+input:focus{
+    outline: 2px solid grey;
+    background-color:rgb(0, 255, 255);
+}
+label{
+    float: left;
+    font-weight: bold;
+    font-family: var(--font-family);
+    padding: 20px
+}
